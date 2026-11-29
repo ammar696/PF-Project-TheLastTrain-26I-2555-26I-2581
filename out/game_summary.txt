@@ -1,25 +1,25 @@
 === THE LAST TRAIN - GAME SUMMARY ===
-Result: VICTORY
-Final Score: 220/520
-Remaining Energy: 37/100
-Remaining Time: 24/50
-Objectives Completed: 12/15
+Result: GAME OVER
+Final Score: 0/520
+Remaining Energy: 99/100
+Remaining Time: 49/50
+Objectives Completed: 0/15
 
 OBJECTIVE CHECKLIST:
-[DONE] Master Key
-[DONE] Clue 4
-[DONE] Clue 2
-[DONE] Clue 7
-[DONE] Cabinet Unlocked
-[DONE] Train Key
-[DONE] Fuse Collected
-[DONE] Fuse Installed
-[DONE] Lift Pass
-[DONE] Lift 2 Active
+[TODO] Master Key
+[TODO] Clue 4
+[TODO] Clue 2
+[TODO] Clue 7
+[TODO] Cabinet Unlocked
+[TODO] Train Key
+[TODO] Fuse Collected
+[TODO] Fuse Installed
+[TODO] Lift Pass
+[TODO] Lift 2 Active
 [TODO] Passenger Rescued
 [TODO] Cat Carrier
 [TODO] Cat Secured
-[DONE] Train Prepared
-[DONE] Mission Victory
+[TODO] Train Prepared
+[TODO] Mission Victory
 
-Audit: Mission completed successfully.
+Audit: Ended early by player.
