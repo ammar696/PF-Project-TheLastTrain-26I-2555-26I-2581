@@ -205,16 +205,18 @@ if(itemSymbol==ENT_CAT_CARRIER && currentFloor==3 && currentRoom==3 && !objectiv
   return true;
 }
 if(itemSymbol==ENT_CABINET_TRAIN_KEY && currentFloor==5 && currentRoom==2 && !objectives[OBJ_TRAIN_PREPARED]){
-  if(!objectives[OBJ_PASSENGER_RESCUED] || !objectives[OBJ_CAT_SECURED]){
-    cout<<"Rescue the passenger (F4-R1) and secure the cat (F3-R3) before departing!\n";
-    return false;
-  }
   objectives[OBJ_TRAIN_PREPARED]=true;
   applyScoreDelta(score,SCORE_PREPARE_TRAIN);
   objectives[OBJ_MISSION_WON]=true;
-  applyScoreDelta(score,SCORE_MISSION_VICTORY);
   applyResourceDelta(energy,time,COST_ITEM_USE_ENERGY,COST_ITEM_USE_TIME);
-  cout<<"Train prepared and boarded! MISSION VICTORY! (+"<<(SCORE_PREPARE_TRAIN+SCORE_MISSION_VICTORY)<<" Score)\n";
+  cout<<"Train prepared and boarded! (+"<<SCORE_PREPARE_TRAIN<<" Score)\n";
+  if(objectives[OBJ_PASSENGER_RESCUED] && objectives[OBJ_CAT_SECURED]){
+    applyScoreDelta(score,SCORE_MISSION_VICTORY);
+    cout<<"FULL MISSION VICTORY! Passenger and cat are safe. (+"<<SCORE_MISSION_VICTORY<<" Score)\n";
+  }
+else{
+    cout<<"Mission complete, but the passenger and/or cat were left behind, so there is no Full Victory bonus.\n";
+}
   return true;
 }
 cout<<"You cannot use '"<<itemSymbol<<"' in F"<<currentFloor<<"-R"<<currentRoom<<".\n";
@@ -331,8 +333,9 @@ while(!checkEndConditions(energy,time,objectives)){
     cout<<"Exiting simulation...\n";
     break;
   }
-  else{
+    else{
     cout<<"Invalid command.\n";
+    cin.ignore(1000,'\n');
   }
 }
 if((energy<=0 || time<=0) && !objectives[OBJ_MISSION_WON]){

@@ -33,6 +33,10 @@ if(!validateStartingRoom(playerFloor,playerRoom,horizontalConn)){
   cerr<<"Error: Invalid or unreachable starting room F"<<playerFloor<<"-R"<<playerRoom<<"\n";
   return 1;
 }
+if (!validateStartingRoom(playerFloor, playerRoom, horizontalConn)) {
+        std::cerr << "Error: starting room is not valid.\n";
+        return 1;
+}
 cout<<"===========================================\n";
 cout<<" THE LAST TRAIN - SIMULATION INITIALIZED   \n";
 cout<<"===========================================\n";

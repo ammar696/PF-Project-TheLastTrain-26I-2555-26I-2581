@@ -1,0 +1,227 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Floor: 1 | Room: 1
+Energy: 100/100 | Time: 50/50 | Score: 0
+Inventory (0/10):
+ Empty
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F1-R2.
+Floor: 1 | Room: 2
+Energy: 97/100 | Time: 48/50 | Score: 0
+Inventory (0/10):
+ Empty
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Collected '<'.
+Master Key acquired! (+10 Score)
+Floor: 1 | Room: 2
+Energy: 96/100 | Time: 47/50 | Score: 10
+Inventory (1/10):
+[< Master Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F1-R1.
+Floor: 1 | Room: 1
+Energy: 93/100 | Time: 45/50 | Score: 10
+Inventory (1/10):
+[< Master Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F2-R1.
+Floor: 2 | Room: 1
+Energy: 91/100 | Time: 44/50 | Score: 10
+Inventory (1/10):
+[< Master Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R1.
+Floor: 3 | Room: 1
+Energy: 89/100 | Time: 43/50 | Score: 10
+Inventory (1/10):
+[< Master Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R2.
+Floor: 3 | Room: 2
+Energy: 87/100 | Time: 42/50 | Score: 10
+Inventory (1/10):
+[< Master Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> floor 3| Room 2
+- 4Clue Digit 4
+- *Fuse
+Discovered Clue Digit 4! (+10 Score)
+Floor: 3 | Room: 2
+Energy: 86/100 | Time: 41/50 | Score: 20
+Inventory (1/10):
+[< Master Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Collected '*'.
+Floor: 3 | Room: 2
+Energy: 85/100 | Time: 40/50 | Score: 20
+Inventory (2/10):
+[< Master Key],[* Fuse]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R3.
+Floor: 3 | Room: 3
+Energy: 82/100 | Time: 38/50 | Score: 20
+Inventory (2/10):
+[< Master Key],[* Fuse]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R4.
+Floor: 3 | Room: 4
+Energy: 80/100 | Time: 37/50 | Score: 20
+Inventory (2/10):
+[< Master Key],[* Fuse]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Collected '('.
+Lift Pass acquired! (+20 Score)
+Floor: 3 | Room: 4
+Energy: 79/100 | Time: 36/50 | Score: 40
+Inventory (3/10):
+[< Master Key],[* Fuse],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Fuse installed at Control Panel! (+20 Score)
+Lift 2 is now fully operational!
+Floor: 3 | Room: 4
+Energy: 78/100 | Time: 35/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R3.
+Floor: 3 | Room: 3
+Energy: 76/100 | Time: 34/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R2.
+Floor: 3 | Room: 2
+Energy: 73/100 | Time: 32/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F3-R1.
+Floor: 3 | Room: 1
+Energy: 71/100 | Time: 31/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F2-R1.
+Floor: 2 | Room: 1
+Energy: 69/100 | Time: 30/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F2-R2.
+Floor: 2 | Room: 2
+Energy: 67/100 | Time: 29/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> No direct path to F1-R3.
+Floor: 2 | Room: 2
+Energy: 67/100 | Time: 29/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F2-R3.
+Floor: 2 | Room: 3
+Energy: 65/100 | Time: 28/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F2-R4.
+Floor: 2 | Room: 4
+Energy: 63/100 | Time: 27/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F4-R4.
+Floor: 4 | Room: 4
+Energy: 59/100 | Time: 24/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F4-R3.
+Floor: 4 | Room: 3
+Energy: 57/100 | Time: 23/50 | Score: 60
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> floor 4| Room 3
+- 2Clue Digit 2
+Discovered Clue Digit 2! (+10 Score)
+Floor: 4 | Room: 3
+Energy: 56/100 | Time: 22/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F4-R4.
+Floor: 4 | Room: 4
+Energy: 54/100 | Time: 21/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F5-R4.
+Floor: 5 | Room: 4
+Energy: 50/100 | Time: 18/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Observation Token applied! (+15 Time)
+Floor: 5 | Room: 4
+Energy: 50/100 | Time: 33/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F5-R3.
+Floor: 5 | Room: 3
+Energy: 47/100 | Time: 31/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F5-R2.
+Floor: 5 | Room: 2
+Energy: 45/100 | Time: 30/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F5-R1.
+Floor: 5 | Room: 1
+Energy: 43/100 | Time: 29/50 | Score: 70
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> floor 5| Room 1
+- 7Clue Digit 7
+- ^Cabinet / Train Key
+Discovered Clue Digit 7! (+10 Score)
+Floor: 5 | Room: 1
+Energy: 42/100 | Time: 28/50 | Score: 80
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Cabinet unlocked! You can now collect the Train Key (^). (+30 Score)
+Floor: 5 | Room: 1
+Energy: 41/100 | Time: 27/50 | Score: 110
+Inventory (2/10):
+[< Master Key],[( Lift Pass]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Collected '^'.
+Train Key acquired! (+10 Score)
+Floor: 5 | Room: 1
+Energy: 40/100 | Time: 26/50 | Score: 120
+Inventory (3/10):
+[< Master Key],[( Lift Pass],[^ Cabinet / Train Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Moved to F5-R2.
+Floor: 5 | Room: 2
+Energy: 38/100 | Time: 25/50 | Score: 120
+Inventory (3/10):
+[< Master Key],[( Lift Pass],[^ Cabinet / Train Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Game saved to ./out/savegame.txt
+Floor: 5 | Room: 2
+Energy: 38/100 | Time: 25/50 | Score: 120
+Inventory (3/10):
+[< Master Key],[( Lift Pass],[^ Cabinet / Train Key]
+Commands: move <F> <R> | inspect | collect <sym> | use <sym> | unlock <code> | map | obj | save | load | quit
+> Train prepared and boarded! (+100 Score)
+Mission complete, but the passenger and/or cat were left behind, so there is no Full Victory bonus.
+Summary written to ./out/game_summary.txt

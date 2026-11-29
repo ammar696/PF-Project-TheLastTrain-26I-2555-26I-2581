@@ -1,13 +1,13 @@
 === THE LAST TRAIN - GAME SUMMARY ===
 Result: GAME OVER
-Final Score: 20/520
-Remaining Energy: 79/100
-Remaining Time: 36/50
-Objectives Completed: 2/15
+Final Score: 0/520
+Remaining Energy: 100/100
+Remaining Time: 50/50
+Objectives Completed: 0/15
 
 OBJECTIVE CHECKLIST:
-[DONE] Master Key
-[DONE] Clue 4
+[TODO] Master Key
+[TODO] Clue 4
 [TODO] Clue 2
 [TODO] Clue 7
 [TODO] Cabinet Unlocked

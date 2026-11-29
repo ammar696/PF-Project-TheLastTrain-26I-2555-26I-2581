@@ -1,0 +1,5 @@
+*.exe
+*.o
+last_train
+.DS_Store
+.vscode/
